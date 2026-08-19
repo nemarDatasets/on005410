@@ -1,8 +1,8 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Semantic_conditioning",
-  "description": "This dataset contains neuroimaging data from a semantic conditioning task designed to investigate how contingency awareness modulates neural responses during fear conditioning. The study examines the relationship between explicit awareness of stimulus-outcome contingencies and the neural mechanisms underlying conditioned fear responses, contributing to understanding of conscious versus unconscious learning processes in aversive conditioning.",
+  "description": "This dataset contains EEG recordings from a semantic conditioning task designed to investigate how contingency awareness influences neural responses during fear conditioning. The data support analyses relating conscious awareness of stimulus contingencies to electrophysiological markers of conditioned fear responses. The dataset was collected and shared to enable reanalysis and replication of findings related to fear learning and conditioning paradigms.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -10,34 +10,19 @@
   },
   "keywords": [
     {
-      "term": "fear conditioning"
+      "term": "EEG"
     },
     {
-      "term": "semantic conditioning"
+      "term": "fear conditioning"
     },
     {
       "term": "contingency awareness"
     },
     {
-      "term": "contingency"
+      "term": "semantic conditioning"
     },
     {
-      "term": "Pavlovian conditioning"
-    },
-    {
-      "term": "neural responses"
-    },
-    {
-      "term": "aversive learning"
-    },
-    {
-      "term": "conscious learning"
-    },
-    {
-      "term": "unconscious learning"
-    },
-    {
-      "term": "electroencephalography"
+      "term": "event-related potentials"
     }
   ],
   "related_identifiers": [
@@ -47,19 +32,19 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on005410",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
       "identifier": "10.1101/2024.08.13.607803",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "IsSupplementTo"
     },
     {
       "identifier": "10.18112/openneuro.ds005410.v1.0.1",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on005410",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_specific": "EEG Dataset",
