@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Semantic_conditioning",
-  "description": "This dataset contains EEG recordings from a semantic conditioning task designed to investigate how contingency awareness influences neural responses during fear conditioning. The data support analyses relating conscious awareness of stimulus contingencies to electrophysiological markers of conditioned fear responses. The dataset was collected and shared to enable reanalysis and replication of findings related to fear learning and conditioning paradigms.",
+  "description": "EEG dataset recorded during a semantic fear conditioning task, used to examine how awareness of the contingency between conditioned stimuli and aversive outcomes shapes neural responses. The data accompany a study of contingency awareness in fear conditioning.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -16,13 +16,15 @@
       "term": "fear conditioning"
     },
     {
-      "term": "contingency awareness"
-    },
-    {
       "term": "semantic conditioning"
     },
     {
-      "term": "event-related potentials"
+      "term": "contingency awareness"
+    },
+    {
+      "term": "Conditioning, Classical",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003214"
     }
   ],
   "related_identifiers": [
@@ -34,7 +36,7 @@
     {
       "identifier": "10.1101/2024.08.13.607803",
       "identifier_type": "DOI",
-      "relation_type": "IsSupplementTo"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.18112/openneuro.ds005410.v1.0.1",
@@ -52,7 +54,7 @@
     "eeg"
   ],
   "sizes": [
-    "21.2 GB (82 files)"
+    "19.75 GB (82 files)"
   ],
   "formats": [
     ".json",
