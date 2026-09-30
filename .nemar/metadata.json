@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Semantic_conditioning",
-  "description": "EEG dataset recorded during a semantic fear conditioning task, used to examine how awareness of the contingency between conditioned stimuli and aversive outcomes shapes neural responses. The data accompany a study of contingency awareness in fear conditioning.",
+  "description": "EEG dataset from a semantic fear conditioning task, collected to examine how awareness of stimulus contingencies shapes neural responses during fear conditioning. The recordings were used in an accompanying study by Pavlov and colleagues on contingency awareness. The data are organized in BIDS format with HED annotations.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
